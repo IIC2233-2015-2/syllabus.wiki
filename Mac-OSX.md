@@ -55,6 +55,8 @@ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | 
 
 Git es un **control de versiones** para nuestros proyectos. Sirve para ir creando respaldos, sincronizarse con un servidor y permitir la colaboración de varias personas en un mismo proyecto.
 
+**Viene por defecto instalado en OSX.**
+
 ### Configuración
 
 Para evitar estar ingresando nuestos datos una y otra vez:
@@ -76,7 +78,7 @@ git config --global --bool pull.rebase true
 
 A la acción de *bajar* un repositorio se le llama `clone` y la acción de *actualizar* se llama `pull`.
 
-Toda acción depende de *donde estemos parados* en la Terminal. Veamos los comandos más comunes para movernos por el computador a través de la terminal:
+Toda acción depende de ***donde estemos parados*** en la Terminal. Veamos los comandos más comunes para movernos por el computador a través de la terminal:
 ```sh
 # Para mostrar donde estamos:
 pwd
@@ -95,7 +97,7 @@ cd mi\ carpeta
 cd ..
 ```
 
-Estos comandos son algunos de los que disponemos en `Bash`. Puedes encontrar más información para principiantes [aquí]( http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything).
+**Estos comandos son algunos de los que disponemos en `Bash`. Puedes encontrar más información para principiantes [aquí]( http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything).**
 
 Ahora con `git`, para clonar el repositorio público del curso:
 ```sh
