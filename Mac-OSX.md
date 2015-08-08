@@ -211,7 +211,7 @@ Es el más liviano, pero es pagado. Sin embargo, tiene un periodo de prueba infi
 brew cask install sublime-text3
 ```
 
-También instalaremos las siguientes librebrías para que nos ayudarán mantener un código bien formateado:
+También instalaremos las siguientes librerías para que nos ayudarán mantener un código bien formateado:
 ```sh
 pip install --upgrade pylint pep8 flake8
 ```
@@ -230,7 +230,7 @@ Al igual que en Atom, lo principal es saber abrir la **Paleta de Comandos** con 
 
 Ahora para instalar paquetes, presionamos `⌘+SHIFT+P` y escribimos: `Install Package`.
 
-Instalamos los siguientes paquetes en order:
+Instalamos los siguientes paquetes en orden:
 * **Anaconda**
 * **SublimeLinter**
 * **SublimeLinter-pylint**
