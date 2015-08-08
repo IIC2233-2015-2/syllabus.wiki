@@ -238,7 +238,7 @@ Al igual que en Atom, lo principal es saber abrir la **Paleta de Comandos** con 
 
 Ahora para instalar paquetes, presionamos `CTRL+SHIFT+P` y escribimos: `Install Package`.
 
-Instalamos los siguientes paquetes en order:
+Instalamos los siguientes paquetes en orden:
 * **Anaconda**
 * **SublimeLinter**
 * **SublimeLinter-pylint**
