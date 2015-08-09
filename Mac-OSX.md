@@ -4,6 +4,13 @@ De aquí en adelante todo se ejecutará en la **`Terminal.app`** que viene por d
 
 # Getting Started
 
+Lo primero es instalar las **Command Line Tools** de **Xcode**:
+
+```sh
+# Si ya habías bajado y ejecutado Xcode quizás no necesites esto
+xcode-select --install
+```
+
 Los **Package managers** que nos permitirá instalar cualquier software de aquí en adelante.
 
 ### [Homebrew](http://brew.sh/)
