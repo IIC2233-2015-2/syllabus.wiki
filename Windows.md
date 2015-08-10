@@ -1,4 +1,10 @@
+> Por Patricio López Juri ([@mrpatiwi](https://github.com/mrpatiwi))
+
+> Ante cualquier problema consultar en el [foro](https://github.com/IIC2233-2015-2/syllabus/issues).
+
 ### Instrucciones generales
+
+**Se recomienda remover la instalación de `Python` usando en Introducción a la Programación.** Pues en el curso usamos la versión `3.4.x`. La instalación de este está más abajo, pero asegúrate de seguir en orden esta guía. 
 
 Aquí se ejecutará en la **`powershell.exe`** en **MODO ADMINISTRADOR** que viene por defecto en Windows.
 
