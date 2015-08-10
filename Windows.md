@@ -6,7 +6,7 @@
 
 **Se recomienda remover la instalación de `Python` usando en Introducción a la Programación.** Pues en el curso usamos la versión `3.4.x`. La instalación de este está más abajo, pero asegúrate de seguir en orden esta guía. 
 
-Aquí se ejecutará en la **`powershell.exe`** en **MODO ADMINISTRADOR** que viene por defecto en Windows.
+Aquí se ejecutará en la **`powershell.exe`** que viene por defecto en Windows en **MODO ADMINISTRADOR**.
 
 Si no la encuentras, puedes ir a `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`
 
@@ -14,7 +14,7 @@ Para ejecutar en **modo administrador**:
 * *Segundo click* o *Click derecho*
 * *Ejecutar como administrador*
 
-Una vez instalado **Chocolatey** podrás usar la `cmd.exe` o `powershell.exe` pero siempre en **MODO ADMINISTRADOR**.
+Una vez instalado **Chocolatey** podrás usar la `cmd.exe` o `powershell.exe` pero siempre en **MODO ADMINISTRADOR** para instalar paquetes.
 
 
 # Getting Started
