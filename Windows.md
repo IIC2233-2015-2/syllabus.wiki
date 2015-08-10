@@ -274,6 +274,13 @@ Para ejecutar un archivo `.py`, presionamos `CTRL+B`. **Ojo que el archivo debe 
 
 Ahora, cuando quieras auto-formatear tu código para seguir el estandar **PEP8**, mientras estemos en un archivo `.py`, en la *Paleta de Comandos* ejecutamos la acción: *Anaconda: Autoformat PEP8 Errors*.
 
+Si no funciona, probablemente sea porque está mal configurado la *ruta* de Python3. Para solucionar esto, vamos a las `Settings - User` pero del paquete `Anaconda` en `Preferences` (no es el mismo que el anterior) y escribimos:
+```json
+{
+ "python_interpreter": "C:\\tools\\python3\\python.exe"
+}
+```
+
 Queda como tarea familiarizarse con la interfaz y con los *atajos*.
 
 
