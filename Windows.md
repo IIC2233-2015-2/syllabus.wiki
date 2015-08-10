@@ -137,6 +137,8 @@ Ahora cuando necesitemos paquetes para Python, los conseguiremos a través de su
 choco install pip -y -f -d
 ```
 
+Puede que este comando genere errores intentando instalar `easy_install`, hay que intentar hasta lograr instalar `pip`. Para saber si quedó correctamente instalado, reiniciamos la terminal nuevamente y probamos que funcione el comando `pip`. Podemos probar con `choco install pip -version 7.1.0` si no resulta. 
+
 Actualizamos `pip` a su última versión:
 ```sh
 pip install --upgrade pip
