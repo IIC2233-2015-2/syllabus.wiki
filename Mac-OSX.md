@@ -1,3 +1,7 @@
+> Por Patricio López Juri ([@mrpatiwi](https://github.com/mrpatiwi))
+
+> Ante cualquier problema consultar en el [foro](https://github.com/IIC2233-2015-2/syllabus/issues).
+
 ### Instrucciones generales
 De aquí en adelante todo se ejecutará en la **`Terminal.app`** que viene por defecto en OSX.
 
