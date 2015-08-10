@@ -3,6 +3,9 @@
 > Ante cualquier problema consultar en el [foro](https://github.com/IIC2233-2015-2/syllabus/issues).
 
 ### Instrucciones generales
+
+**Se recomienda remover la instalación de `Python` usando en Introducción a la Programación.** Pues en el curso usamos la versión `3.4.x`. La instalación de este está más abajo, pero asegúrate de seguir en orden esta guía. 
+
 De aquí en adelante todo se ejecutará en la **`Terminal.app`** que viene por defecto en OSX.
 
 
