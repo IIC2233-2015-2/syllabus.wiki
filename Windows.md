@@ -47,13 +47,13 @@ choco install firefox -y
 ```
 
 Otras acciones para `choco` son:
-* `uninstall`
-* `search`
+* `uninstall`: para borrar paquetes. Por ejemplo: `choco uninstall firefox`
+* `search`: para buscar paquetes. Otra opción es buscarlos en [la página de Chocolatey](https://chocolatey.org/packages?q=firefox)
 * `-h`: para ver todos los comandos disponibles.
 
-Para borrar los archivos de instalación, debes ir a `C:\ProgramData\chocolatey\lib` y borrar todos los contenidos de esa carpeta.
+Para borrar los archivos de instalación, debes ir a `C:\ProgramData\chocolatey\lib` y borrar con cuidado los contenidos de esa carpeta.
 
-Puedes buscar más programas en: https://chocolatey.org/packages
+Puedes buscar más programas y paquetes en: https://chocolatey.org/packages
 
 
 # Software obligatorio
@@ -74,7 +74,7 @@ Para evitar estar ingresando nuestos datos una y otra vez:
 ```sh
 echo "Nos identificamos"
 git config --global user.name "NOMBRE APELLIDO"
-git config --global user.email correo@uc.com
+git config --global user.email correo@foo.com
 
 echo "Con este comando solo se nos preguntará una vez nuestra contraseña"
 git config --global credential.helper wincred
@@ -92,6 +92,8 @@ git config --global --bool pull.rebase true
 
 A la acción de *bajar* un repositorio se le llama `clone` y la acción de *actualizar* se llama `pull`.
 
+##### Introducción a la consola de Windows
+
 Toda acción depende de ***donde estemos parados*** en la Terminal. Veamos los comandos más comunes para movernos por el computador a través de la terminal:
 ```sh
 echo "Para ver el listado de carpetas y archivos:"
@@ -105,6 +107,8 @@ cd ..
 ```
 
 **Estos son algunos de los comandos que disponemos en Windows. Puedes encontrar más información para principiantes [aquí](http://www.makeuseof.com/tag/a-beginners-guide-to-the-windows-command-line/).**
+
+##### Introducción a la consola de `git`
 
 Ahora con `git`, para clonar el repositorio público del curso:
 ```sh
@@ -143,7 +147,7 @@ Ahora cuando necesitemos paquetes para Python, los conseguiremos a través de su
 choco install pip -y -f -d
 ```
 
-Puede que este comando genere errores intentando instalar `easy_install`, hay que intentar hasta lograr instalar `pip`. Para saber si quedó correctamente instalado, reiniciamos la terminal nuevamente y probamos que funcione el comando `pip`. Podemos probar con `choco install pip -version 7.1.0` si no resulta. 
+Puede que este comando genere errores intentando instalar `easy_install`, hay que intentar hasta lograr instalar al menos `pip`. Para saber si quedó correctamente instalado, reiniciamos la terminal nuevamente y probamos que funcione el comando `pip`. Podemos probar con `choco install pip -version 7.1.0` si no resulta. 
 
 Actualizamos `pip` a su última versión:
 ```sh
@@ -186,7 +190,8 @@ choco install atom -y
 ```
 
 **Reiniciamos la terminal nuevamente**, y ahora tenemos los siguientes comandos:
-* `atom`: Permite abrir el editor de texto Atom.
+* `atom`: Abre el editor de texto.
+  * Podemos usar `atom .` para abrirlo directamente en la carpeta donde estamos parados.
 * `apm`: *Atom Package Manager*, otro administrador de paquetes.
 
 Instalaremos algunos *plug-ins* a través de `apm` en conjunto con `pip` para adaptarla al desarrollo en Python.
