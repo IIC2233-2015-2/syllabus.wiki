@@ -79,12 +79,12 @@ Para evitar estar ingresando nuestos datos una y otra vez:
 ```sh
 # Nos identificamos
 git config --global user.name "NOMBRE APELLIDO"
-git config --global user.email "correo@uc.com"
+git config --global user.email "correo@foo.com"
 
 # Habilitamos los colores :)
 git config --global color.ui auto
 
-# Para evitar problemas de sincronización
+# Para evitar problemas de sincronización:
 # Automaticamente, cada vez que intentemos subir algo,
 # primero se asegurará de bajar lo que esté en la nube.
 git config --global --bool pull.rebase true
@@ -93,6 +93,8 @@ git config --global --bool pull.rebase true
 ### Uso
 
 A la acción de *bajar* un repositorio se le llama `clone` y la acción de *actualizar* se llama `pull`.
+
+##### Introducción a `Bash`
 
 Toda acción depende de ***donde estemos parados*** en la Terminal. Veamos los comandos más comunes para movernos por el computador a través de la terminal:
 ```sh
@@ -109,11 +111,13 @@ cd nombrecarpeta
 # Por ejemplo, supongamos que queremos entrar a la carpeta 'mi carpeta'
 cd mi\ carpeta
 
-# Para retoceder
+# Para retroceder
 cd ..
 ```
 
 **Estos comandos son algunos de los que disponemos en `Bash`. Puedes encontrar más información para principiantes [aquí]( http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything).**
+
+##### Introducción a `git`
 
 Ahora con `git`, para clonar el repositorio público del curso:
 ```sh
