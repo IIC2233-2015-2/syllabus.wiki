@@ -189,7 +189,8 @@ brew cask install atom
 ```
 
 Ahora tenemos los siguientes comandos:
-* `atom`: Abrimos el editor de texto.
+* `atom`: Abre el editor de texto.
+  * Podemos usar `atom .` para abrirlo directamente en la carpeta donde estamos parados.
 * `apm`: *Atom Package Manager*, otro administrador de paquetes.
 
 Instalaremos algunos *plug-ins* a través de `apm` en conjunto con `pip` para adaptarla al desarrollo en Python.
