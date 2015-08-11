@@ -39,8 +39,10 @@ brew cask install firefox
 ```
 
 Otras acciones, tanto para `brew` y `brewk cask`, son:
-* `uninstall`
-* `search`
+* `uninstall` para borrar paquetes.
+* `search`: para buscar paquetes.
+* `update`: para actualizar la lista total de paquetes. Es recomendable hacer esto antes de instalar cualquier cosa.
+* `upgrade`: actualiza los paquetes en base a la última versión disponible (que la consigue de `update`). 
 * `cleanup`: para borrar los archivos de instalación que usan espacio.
 * `help`: para ver todos los comandos disponibles.
 
