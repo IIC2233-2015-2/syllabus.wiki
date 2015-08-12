@@ -6,7 +6,7 @@
 
 # Advertencia
 
-**La guía está en versión beta, pues no ha sido totalmente probada!**
+**La guía está en versión beta. Ayudarías mucho descubriendo si hay errores.**
 
 ### Instrucciones generales
 
