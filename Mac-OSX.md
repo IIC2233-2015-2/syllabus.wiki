@@ -165,10 +165,12 @@ pip3 install --upgrade matplotlib
 
 En algún momento durante el transcurso del semestre necesitaremos usar y desarrollar interfaces visuales. Para esto necesitamos **PyQt**.
 
-Como es de esperarse, se instala así (es un archivo pesado):
+Se instala así (es un archivo pesado y tomará unos minutos en instalarse):
 ```sh
-brew install pyqt
+brew install pyqt --with-python3
 ```
+
+Si por casualidad lo instalaste sin el `--with-python3`, tenemos que borrar la instalación con `brew uninstall pyqt` y volver a instalarlo con el comando de arriba.
 
 Para asegurarnos que se instaló bien ejecutamos este comando dentro de Python y no debería generar errores:
 ```python
