@@ -202,9 +202,9 @@ Instalaremos algunos *plug-ins* a través de `apm` en conjunto con `pip` para ad
 pip3 install --upgrade pylint pep8 flake8
 
 # Lo integramos con Atom
-apm install linter linter-pylint linter-pep8
+apm install linter linter-pylint linter-pep8 linter-flake8
 
-# Para poder ejeutar código
+# Para poder ejecutar código
 apm install script
 
 # Para autocompletar mientras programamos
