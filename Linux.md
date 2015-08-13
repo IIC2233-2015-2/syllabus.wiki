@@ -179,7 +179,7 @@ Instalaremos algunos *plug-ins* a través de `apm` en conjunto con `pip` para ad
 sudo pip3 install --upgrade pylint pep8 flake8
 
 # Lo integramos con Atom
-sudo apm install linter linter-pylint linter-pep8
+sudo apm install linter linter-pylint linter-pep8 linter-flake8
 
 # Para poder ejeutar código
 sudo apm install script
@@ -352,4 +352,3 @@ Esto se hace en **Configuración**, vamos a `Editor` -> `General` -> `Appearence
 ### Uso
 
 Para ejecutar un archivo, hacemos *Segundo click* o *Click derecho* en uno, y presionamos `Run`.
-
