@@ -118,6 +118,15 @@ sudo apt-get install python3 python3-pip
 ```sh
 sudo pacman -S python python-pip
 ```
+-----
+**Atención usuarios de Ubuntu:** Si eres usuario de Ubuntu ahora debes colocar
+
+```sh
+# Gracias a [@djpassi](https://github.com/djpassi)
+sudo apt-get install libfreetype6-dev libxft-dev
+```
+-----
+
 Instalemos algunas librerías de Python por medio de **`pip`**, el administrador de paquetes de Python.
 
 Instalemos algunas librerías que usaremos durante el curso:
