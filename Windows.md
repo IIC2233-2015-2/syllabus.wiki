@@ -135,26 +135,23 @@ Una vez listo, te recomendamos bajar esta hoja de referencia con los comandos t�
 
 ## [Python 3.x](https://www.python.org/)
 
+#### UPDATE
+
 Simplemente hacemos:
 ```sh
-choco install python3 -y
+choco install python -y
 ```
 
 Volvemos a abrir y cerrar la terminal en modo administrador. Una vez abierta, podemos escribir `python` y debería abrir `Python 3` donde podemos escribir código.
 
-Ahora cuando necesitemos paquetes para Python, los conseguiremos a través de su propio administrador de paquetes: **`pip`**.
+Ahora cuando necesitemos paquetes para Python, los conseguiremos a través de su propio administrador de paquetes: **`pip`**. Este viene al instalar Python si hicimos bien el paso anterior, solo que no está *linkeado*.
+
+Tenemos que agregarlo a nuestra variable `PATH`. Sin entrar mucho en detalle, **solo si instalaste Python con el paso anterior**, hacemos:
 ```sh
-choco install pip -y -f -d
+[Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\tools\python\Scripts\", "User")
 ```
 
-Puede que este comando genere errores intentando instalar `easy_install`, hay que intentar hasta lograr instalar al menos `pip`. Para saber si quedó correctamente instalado, reiniciamos la terminal nuevamente y probamos que funcione el comando `pip`. Podemos probar con `choco install pip -version 7.1.0` si no resulta. 
-
-Actualizamos `pip` a su última versión:
-```sh
-pip install --upgrade pip
-```
-
-Instalemos algunas librerías que usaremos durante el curso:
+Reiniciamos la terminal e instalemos algunas librerías que usaremos durante el curso:
 ```sh
 echo "En orden para evitar problemas."
 pip install --upgrade simpy
