@@ -88,6 +88,11 @@ git config --global color.ui auto
 # Automaticamente, cada vez que intentemos subir algo,
 # primero se asegurará de bajar lo que esté en la nube.
 git config --global --bool pull.rebase true
+
+# En algún momento podríamos tener problemas de 'merge'.
+# El editor que viene por defecto es 'vim' y es muy poco amigable.
+# Vamos a cambiarlo por 'nano' que es más simple :)
+git config --global core.editor "nano"
 ```
 
 ### Uso
