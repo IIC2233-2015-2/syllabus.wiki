@@ -239,10 +239,7 @@ pip install --upgrade pylint pep8 flake8
 
 Para adaptarlo al desarrollo en Python, debemos instalar el [Package Control](https://packagecontrol.io/installation).
 
-Abrimos Sublime Text 3, vamos a `Vista` -> `Mostrar consola` y pegamos y ejecutamos lo siguiente:
-```python
-import urllib.request,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a3098092775ccb37ca9d6b2e4b7d'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://packagecontrol.io/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)
-```
+**Abrimos Sublime Text 3, vamos a `Vista` -> `Mostrar consola` y pegamos y ejecutamos el código que aparece aquí: https://packagecontrol.io/installation#st3**
 
 Al igual que en Atom, lo principal es saber abrir la **Paleta de Comandos** con `CTRL+SHIFT+P` porque aquí podemos ejecutar casi todos los comandos disponibles buscandolos como texto.
 
