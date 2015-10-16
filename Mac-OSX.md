@@ -146,6 +146,9 @@ Te recomendamos que hagas este tutorial de intrucción a git: [Try Git](https://
 
 Una vez listo, te recomendamos bajar esta hoja de referencia con los comandos típicos de git: [Github Cheat Sheet](https://training.github.com/kit/downloads/es/github-git-cheat-sheet.pdf)
 
+#### Recordar credenciales
+
+Para evitar estar escribiendo nuestros datos una y otra vez, te recomiendo revisar: https://help.github.com/articles/caching-your-github-password-in-git/#platform-mac
 
 ## [Python 3.x](https://www.python.org/)
 
